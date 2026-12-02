@@ -82,7 +82,7 @@ export default function Hero() {
             className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-6"
           >
             <Link 
-              href="/features" 
+              href="/features"
               className="group relative px-8 py-4 rounded-xl bg-gradient-to-r from-primary to-primary-light text-white font-bold text-lg shadow-lg hover:shadow-primary/30 hover:scale-105 transition-all duration-300 flex items-center gap-3"
             >
               <span>{t('home.hero.ctaPrimaryNew')}</span>

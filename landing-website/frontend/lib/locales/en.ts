@@ -1495,7 +1495,6 @@ export const en = {
         content: [
           '6.1 Access and Correction: You have the right to access the personal information we hold about you and to request correction of any inaccurate information.',
           '6.2 Deletion: You have the right to request deletion of your personal information, subject to applicable legal requirements and our legitimate business interests.',
-          '6.3 Data Portability: You have the right to receive your personal information in a structured, commonly used, and machine-readable format.',
           '6.4 To exercise any of these rights, please contact us at richard@oioption.com.',
         ],
       },

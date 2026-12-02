@@ -4,7 +4,6 @@ import { getRuntimeInsights } from '@/lib/insights-api'
 import { LOCALE_TAGS, SUPPORTED_LOCALES, type Locale } from '@/lib/locales/config'
 import { getAllResearchAuthors } from '@/lib/research-authors'
 import { localizePath } from '@/lib/locale-routing'
-import { getSupportedLocalesForInsight, getSupportedLocalesForRoute } from '@/lib/public-locale-coverage'
 import { SITEMAP_ROUTES, absoluteUrl } from '@/lib/seo'
 
 export const revalidate = 3600

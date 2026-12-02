@@ -8,7 +8,6 @@ import { getRequestLocale } from '@/lib/request-locale'
 import { getResearchAuthor, getResearchAuthorByArticleSlug, getResearchAuthorProfilePath } from '@/lib/research-authors'
 import { absoluteUrl, safeJsonLd, buildArticleJsonLd, buildBreadcrumbJsonLd } from '@/lib/seo'
 import { getLocalizedLanguageAlternatesForLocales } from '@/lib/seo-request'
-import { getCanonicalLocaleForInsight, getSupportedLocalesForInsight } from '@/lib/public-locale-coverage'
 import { getPrimaryTopicClusterForArticle, getTopicClustersForArticle, getTopicKeywordsForArticle } from '@/lib/topic-clusters'
 
 export const dynamic = 'force-dynamic'

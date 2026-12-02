@@ -9,7 +9,6 @@ import Link from '@/components/i18n/LocalizedLink'
 import { useI18n } from '@/lib/i18n'
 import { localizePath, stripLocalePrefix } from '@/lib/locale-routing'
 import { LOCALE_LABELS, type Locale } from '@/lib/locales/config'
-import { getSupportedLocalesForRoute } from '@/lib/public-locale-coverage'
 
 const navItems = [
   { href: '/', key: 'home' },

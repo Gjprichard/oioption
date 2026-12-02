@@ -5,7 +5,6 @@ import { DEFAULT_LOCALE, LOCALE_TAGS, type Locale } from '@/lib/locales/config'
 import type { SeoPageConfig } from '@/lib/seo'
 import { DEFAULT_OG_IMAGE, absoluteUrl, titleWithBrand } from '@/lib/seo'
 import { localizePath } from '@/lib/locale-routing'
-import { getCanonicalLocaleForRoute, getSupportedLocalesForRoute } from '@/lib/public-locale-coverage'
 import { getRequestLocale } from '@/lib/request-locale'
 
 export async function getRequestCanonicalUrl(path: string) {

@@ -1,4 +1,3 @@
-import { buildFeedXml } from '@/lib/machine-readable'
 
 export const dynamic = 'force-dynamic'
 

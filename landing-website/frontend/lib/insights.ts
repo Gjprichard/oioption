@@ -10,7 +10,6 @@ import {
   TRADING_COGNITION_PT_INSIGHTS,
   TRADING_COGNITION_RU_INSIGHTS,
   TRADING_COGNITION_ZH_INSIGHTS,
-} from '@/lib/trading-cognition-insights'
 import type { TopicClusterKey } from '@/lib/topic-clusters'
 
 export const INSIGHT_PILLARS = ['daily_research', 'us_equity_research', 'macro', 'trading_cognition'] as const

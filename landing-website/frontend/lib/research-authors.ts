@@ -1,6 +1,5 @@
 import { DEFAULT_LOCALE, type Locale } from '@/lib/locales/config'
 import { localizePath } from '@/lib/locale-routing'
-import { getSupportedLocalesForRoute } from '@/lib/public-locale-coverage'
 
 export interface ResearchAuthorProfile {
   slug: string

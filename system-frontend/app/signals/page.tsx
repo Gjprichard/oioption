@@ -18,7 +18,7 @@ import {
 import { useRecentSignals, useSignalHistory } from '@/lib/hooks/useSignals'
 import { useOptionStatistics } from '@/lib/hooks/useOptionData'
 import { useEagleDecisionFusion } from '@/lib/hooks/useEagleDecision'
-import { useStrategySignals } from '@/lib/trading-api'
+import { useStrategySignals } from '@/lib/market-data-api'
 import { useTranslation } from '@/lib/i18n'
 import { useMarketFilters } from '@/lib/market-filters'
 import { canonicalExchangeKey, exchangeDisplayName } from '@/lib/utils/market'

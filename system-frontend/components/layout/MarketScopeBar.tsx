@@ -7,7 +7,7 @@ import {
   type MarketScope,
   type MarketTimeRange,
 } from '@/lib/market-filters'
-import { useEquityMarketUniverse } from '@/lib/trading-api'
+import { useEquityMarketUniverse } from '@/lib/market-data-api'
 import { useTranslation } from '@/lib/i18n'
 
 const CRYPTO_SYMBOLS = ['BTC', 'ETH']

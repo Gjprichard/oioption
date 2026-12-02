@@ -1,6 +1,6 @@
 'use client'
 
-import { useEquityMarketUniverse } from '@/lib/trading-api'
+import { useEquityMarketUniverse } from '@/lib/market-data-api'
 import { useMarketFilters } from '@/lib/market-filters'
 
 /** Shared market capability/status surface for research and execution pages. */

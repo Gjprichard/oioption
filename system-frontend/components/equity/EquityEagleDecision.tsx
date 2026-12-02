@@ -13,7 +13,7 @@ import { EmptyState, LoadingState } from '@/components/ui/LoadingEmpty'
 import { useTranslation } from '@/lib/i18n'
 import { useMarketFilters } from '@/lib/market-filters'
 import { useEagleDecisionFusion } from '@/lib/hooks/useEagleDecision'
-import { useEquityMonitoring } from '@/lib/trading-api'
+import { useEquityMonitoring } from '@/lib/market-data-api'
 import type { EagleDecisionRecord } from '@/lib/types'
 import { formatAge, formatNumber, formatPercent, formatTimestamp } from './format'
 

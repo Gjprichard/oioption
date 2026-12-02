@@ -16,7 +16,7 @@ import {
 } from '@/components/charts/ChartTheme'
 import { useNetPositionSnapshot } from '@/lib/hooks/useNetPosition'
 import { useChipAnalysis } from '@/lib/hooks/useAdvancedData'
-import { useEquityOptionAnalysis } from '@/lib/trading-api'
+import { useEquityOptionAnalysis } from '@/lib/market-data-api'
 import { normalizeExchangeDisplay } from '@/lib/utils/exchangeNormalization'
 import { useAuth } from '@/lib/auth'
 import { useMarketFilters } from '@/lib/market-filters'

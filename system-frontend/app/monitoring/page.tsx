@@ -21,7 +21,7 @@ import {
   ACTIVITY_COLORSCALE,
 } from '@/components/charts/ChartTheme'
 import { useOptionData, useOptionStatistics } from '@/lib/hooks/useOptionData'
-import { useEquityOptionAnalysis } from '@/lib/trading-api'
+import { useEquityOptionAnalysis } from '@/lib/market-data-api'
 import { adaptEquityOptionAnalysis } from '@/lib/market-adapters'
 import { normalizeExchangeDisplay } from '@/lib/utils/exchangeNormalization'
 import { type ColumnDef } from '@tanstack/react-table'

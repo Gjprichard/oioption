@@ -20,7 +20,7 @@ import { useOptionData } from '@/lib/hooks/useOptionData'
 import { useMemo, useState } from 'react'
 import { useAuth } from '@/lib/auth'
 import { useMarketFilters } from '@/lib/market-filters'
-import { useEquityOptionAnalysis } from '@/lib/trading-api'
+import { useEquityOptionAnalysis } from '@/lib/market-data-api'
 import { Zap, AlertTriangle, Activity, PieChart, TrendingUp } from 'lucide-react'
 
 // ─── Utility ──────────────────────────────────────────────────────────────────

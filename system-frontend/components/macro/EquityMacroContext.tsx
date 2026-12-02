@@ -2,7 +2,7 @@
 
 import { Activity, BarChart3, Gauge, ShieldAlert } from 'lucide-react'
 import { useMarketFilters } from '@/lib/market-filters'
-import { useEquityOptionFactors } from '@/lib/trading-api'
+import { useEquityOptionFactors } from '@/lib/market-data-api'
 
 type MacroAggregate = {
   macroTemperature?: number

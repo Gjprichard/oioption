@@ -216,7 +216,7 @@ async def attach_release_headers(request: Request, call_next):
 # Register routers
 # ---------------------------------------------------------------------------
 
-from app.routers import options, signals, net_positions, eagle_decision, news, visualization, trading, system, auth, chip_analysis, kline, strategy_config, doomsday
+from app.routers import options, signals, net_positions, eagle_decision, news, visualization, auth, chip_analysis, kline, strategy_config, doomsday
 
 app.include_router(auth.router, prefix="/api")
 app.include_router(options.router, prefix="/api")
@@ -225,8 +225,6 @@ app.include_router(net_positions.router, prefix="/api")
 app.include_router(eagle_decision.router, prefix="/api")
 app.include_router(news.router, prefix="/api")
 app.include_router(visualization.router, prefix="/api")
-app.include_router(trading.router, prefix="/api")
-app.include_router(system.router, prefix="/api")
 app.include_router(chip_analysis.router, prefix="/api")
 app.include_router(kline.router, prefix="/api")
 app.include_router(strategy_config.router, prefix="/api")

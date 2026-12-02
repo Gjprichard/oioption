@@ -13,7 +13,7 @@ import {
   useEquityMonitoring,
   useEquityOptionFactors,
   useStrategySignals,
-} from '@/lib/trading-api'
+} from '@/lib/market-data-api'
 import { useTranslation } from '@/lib/i18n'
 import { asObject, formatAge, formatNumber, formatPercent, formatTimestamp } from './format'
 

@@ -17,7 +17,7 @@ import { useVolSurfaceModels } from '@/lib/hooks/useVisualizationData'
 import { useState, useMemo, useEffect } from 'react'
 import { useAuth } from '@/lib/auth'
 import { useMarketFilters } from '@/lib/market-filters'
-import { useEquityOptionAnalysis } from '@/lib/trading-api'
+import { useEquityOptionAnalysis } from '@/lib/market-data-api'
 import { canonicalExchangeKey, canonicalUnderlying, exchangeDisplayName } from '@/lib/utils/market'
 import { Box, BarChart3, Activity, TrendingUp, Layers, PieChart } from 'lucide-react'
 

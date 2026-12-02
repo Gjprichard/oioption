@@ -1,5 +1,5 @@
 import type { OptionRecord } from '@/lib/types'
-import type { EquityOptionAnalysisResponse } from '@/lib/trading-api'
+import type { EquityOptionAnalysisResponse } from '@/lib/market-data-api'
 
 export interface MarketDataQuality {
   source: string

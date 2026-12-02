@@ -5,8 +5,8 @@ import { useMemo } from 'react'
 import { useQuery } from '@tanstack/react-query'
 import { useMarketFilters } from '@/lib/market-filters'
 import { apiRequest } from '@/lib/api'
-import { useEquityOptionAnalysis, useEquityOptionFactors } from '@/lib/trading-api'
-import { useEquityMarketUniverse } from '@/lib/trading-api'
+import { useEquityOptionAnalysis, useEquityOptionFactors } from '@/lib/market-data-api'
+import { useEquityMarketUniverse } from '@/lib/market-data-api'
 import { useTranslation } from '@/lib/i18n'
 
 type StrategySignal = {

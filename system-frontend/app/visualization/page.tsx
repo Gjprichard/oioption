@@ -22,7 +22,7 @@ import {
 } from '@/components/charts/ChartTheme'
 import { useOptionData } from '@/lib/hooks/useOptionData'
 import { useKlineData } from '@/lib/hooks/useAdvancedData'
-import { useEquityOptionAnalysis } from '@/lib/trading-api'
+import { useEquityOptionAnalysis } from '@/lib/market-data-api'
 import { adaptEquityOptionAnalysis } from '@/lib/market-adapters'
 import { normalizeExchangeDisplay } from '@/lib/utils/exchangeNormalization'
 import { useAuth } from '@/lib/auth'

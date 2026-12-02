@@ -15,7 +15,7 @@ import { PermissionNotice } from '@/components/ui/PermissionNotice'
 import { useAuth } from '@/lib/auth'
 import { useTranslation } from '@/lib/i18n'
 import { useMarketFilters } from '@/lib/market-filters'
-import { useEquityMonitoring, useEquityOptionAnalysis } from '@/lib/trading-api'
+import { useEquityMonitoring, useEquityOptionAnalysis } from '@/lib/market-data-api'
 import { formatAge, formatNumber, formatPercent, formatTimestamp } from './format'
 
 function sum(values: Array<number | null>): number {

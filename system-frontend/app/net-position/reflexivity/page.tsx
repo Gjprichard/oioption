@@ -10,7 +10,7 @@ import {
   CHART_COLORS, YAXIS2_DEFAULTS, hLine, vLine, chartAnnotation,
 } from '@/components/charts/ChartTheme'
 import { useNetPositionSnapshot } from '@/lib/hooks/useNetPosition'
-import { useEquityOptionAnalysis, useRealtimePrice } from '@/lib/trading-api'
+import { useEquityOptionAnalysis, useRealtimePrice } from '@/lib/market-data-api'
 import { useMemo, useState } from 'react'
 import { Target, BarChart3, Radar, Magnet, Activity, TrendingUp, Shield, AlertTriangle } from 'lucide-react'
 import { useTranslation } from '@/lib/i18n'

@@ -7,7 +7,7 @@ import MarketScopeBar from '@/components/layout/MarketScopeBar'
 import MarketCapabilityStrip from '@/components/layout/MarketCapabilityStrip'
 import MetricCard from '@/components/ui/MetricCard'
 import { EmptyState, LoadingState } from '@/components/ui/LoadingEmpty'
-import { useStrategySignals } from '@/lib/trading-api'
+import { useStrategySignals } from '@/lib/market-data-api'
 import { useTranslation } from '@/lib/i18n'
 import { asObject, formatAge, formatNumber, formatPercent, formatTimestamp } from './format'
 

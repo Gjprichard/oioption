@@ -18,7 +18,7 @@ import {
 import { useOptionStatistics, useTableCounts } from '@/lib/hooks/useOptionData'
 import { useRecentSignals } from '@/lib/hooks/useSignals'
 import { useEagleDecisionFusion } from '@/lib/hooks/useEagleDecision'
-import { useSystemicRiskStatus } from '@/lib/trading-api'
+import { useSystemicRiskStatus } from '@/lib/market-data-api'
 import { useMarketFilters } from '@/lib/market-filters'
 import { getActiveMacroBlueprint, getMacroDashboard } from '@/lib/macro-api'
 import { normalizeRiskLevel as normalizeDecisionRiskLevel, normalizeSignalDirection } from '@/lib/utils/decisionNormalization'

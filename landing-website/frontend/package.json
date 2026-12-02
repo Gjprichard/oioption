@@ -1,0 +1,36 @@
+{
+  "name": "heideger-landing",
+  "version": "4.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 3000",
+    "build": "next build --webpack",
+    "start": "next start -p 3000",
+    "lint": "next lint",
+    "test:narrative": "tsc -p tsconfig.test.json && node --experimental-strip-types --test lib/market-narrative.test.ts",
+    "test:news": "tsc -p tsconfig.test.json && node --experimental-strip-types --test lib/public-news.test.ts"
+  },
+  "dependencies": {
+    "clsx": "^2.0.0",
+    "framer-motion": "^12.38.0",
+    "lucide-react": "^1.14.0",
+    "next": "^16.2.11",
+    "next-intl": "^4.11.0",
+    "qrcode.react": "^4.2.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "tailwind-merge": "^2.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "@types/react": "^19.2.2",
+    "@types/react-dom": "^19.2.2",
+    "autoprefixer": "^10.4.16",
+    "postcss": "8.5.26",
+    "tailwindcss": "^3.3.6",
+    "typescript": "^5.3.0"
+  },
+  "overrides": {
+    "postcss": "8.5.26"
+  }
+}

@@ -1,0 +1,61 @@
+query,region,country,timezone,locale,segment,persona,warmth,priority_tier,crm_stage,max_results
+institutional crypto options trading firms,Global,,UTC,en,hedge_fund,trader_desk,cold,A,new,40
+crypto options market makers,Global,,UTC,en,market_maker,trader_desk,cold,A,new,40
+digital asset derivatives trading desks,Global,,UTC,en,hedge_fund,trader_desk,cold,A,new,35
+crypto otc options desks,Global,,UTC,en,otc_desk,trader_desk,cold,A,new,35
+bitcoin options liquidity providers,Global,,UTC,en,market_maker,trader_desk,cold,A,new,30
+ethereum options market makers,Global,,UTC,en,market_maker,trader_desk,cold,A,new,30
+digital asset managing partners,Global,,UTC,en,vc_pe,pm_cio,cold,A,new,30
+crypto venture partners,Global,,UTC,en,vc_pe,pm_cio,cold,A,new,30
+institutional crypto trading leadership team,Global,,UTC,en,hedge_fund,trader_desk,cold,A,new,30
+crypto options head of trading,Global,,UTC,en,market_maker,trader_desk,cold,A,new,25
+digital asset portfolio managers,Global,,UTC,en,hedge_fund,pm_cio,cold,A,new,25
+crypto investor relations team,Global,,UTC,en,vc_pe,pm_cio,cold,B,new,20
+digital asset venture capital firms,Global,,UTC,en,vc_pe,pm_cio,cold,B,new,40
+crypto hedge funds,Global,,UTC,en,hedge_fund,pm_cio,cold,A,new,40
+institutional crypto trading firms,Global,,UTC,en,trader_desk,trader_desk,cold,A,new,40
+crypto market makers,Global,,UTC,en,market_maker,trader_desk,cold,A,new,40
+digital asset family offices,Global,,UTC,en,family_office,pm_cio,cold,B,new,30
+cryptocurrency venture capital united states,North America,United States,America/New_York,en,vc_pe,pm_cio,cold,A,new,35
+digital asset hedge fund united states,North America,United States,America/New_York,en,hedge_fund,pm_cio,cold,A,new,35
+crypto market maker united states,North America,United States,America/New_York,en,market_maker,trader_desk,cold,A,new,30
+digital asset family office united states,North America,United States,America/New_York,en,family_office,pm_cio,cold,B,new,25
+cryptocurrency venture capital canada,North America,Canada,America/Toronto,en,vc_pe,pm_cio,cold,B,new,25
+digital asset hedge fund canada,North America,Canada,America/Toronto,en,hedge_fund,pm_cio,cold,B,new,25
+cryptocurrency venture capital europe,Europe,,Europe/London,en,vc_pe,pm_cio,cold,A,new,40
+digital asset hedge fund europe,Europe,,Europe/London,en,hedge_fund,pm_cio,cold,A,new,40
+crypto market maker europe,Europe,,Europe/London,en,market_maker,trader_desk,cold,A,new,30
+digital asset family office europe,Europe,,Europe/London,en,family_office,pm_cio,cold,B,new,25
+cryptocurrency venture capital united kingdom,Europe,United Kingdom,Europe/London,en,vc_pe,pm_cio,cold,A,new,30
+digital asset hedge fund united kingdom,Europe,United Kingdom,Europe/London,en,hedge_fund,pm_cio,cold,A,new,30
+cryptocurrency venture capital switzerland,Europe,Switzerland,Europe/Zurich,en,vc_pe,pm_cio,cold,A,new,30
+digital asset hedge fund switzerland,Europe,Switzerland,Europe/Zurich,en,hedge_fund,pm_cio,cold,A,new,30
+fonds crypto europe,Europe,,Europe/Paris,fr,vc_pe,pm_cio,cold,B,new,25
+fonds d'investissement crypto france,Europe,France,Europe/Paris,fr,hedge_fund,pm_cio,cold,B,new,25
+capital risque crypto europe,Europe,,Europe/Paris,fr,vc_pe,pm_cio,cold,B,new,25
+fondos de inversion cripto europa,Europe,,Europe/Madrid,es,hedge_fund,pm_cio,cold,B,new,25
+fundos cripto portugal,Europe,Portugal,Europe/Lisbon,pt,vc_pe,pm_cio,cold,B,new,20
+crypto venture capital middle east,Middle East,,Asia/Dubai,en,vc_pe,pm_cio,cold,A,new,30
+digital asset hedge fund middle east,Middle East,,Asia/Dubai,en,hedge_fund,pm_cio,cold,A,new,30
+crypto market maker dubai,Middle East,United Arab Emirates,Asia/Dubai,en,market_maker,trader_desk,cold,A,new,25
+digital asset investment firm abu dhabi,Middle East,United Arab Emirates,Asia/Dubai,en,hedge_fund,pm_cio,cold,A,new,25
+crypto venture capital bahrain,Middle East,Bahrain,Asia/Bahrain,en,vc_pe,pm_cio,cold,B,new,20
+crypto venture capital asia,Asia-Pacific,,Asia/Singapore,en,vc_pe,pm_cio,cold,A,new,35
+digital asset hedge fund asia,Asia-Pacific,,Asia/Singapore,en,hedge_fund,pm_cio,cold,A,new,35
+crypto market maker singapore,Asia-Pacific,Singapore,Asia/Singapore,en,market_maker,trader_desk,cold,A,new,25
+cryptocurrency venture capital australia,Asia-Pacific,Australia,Australia/Sydney,en,vc_pe,pm_cio,cold,B,new,25
+digital asset hedge fund australia,Asia-Pacific,Australia,Australia/Sydney,en,hedge_fund,pm_cio,cold,B,new,25
+暗号資産 ベンチャーキャピタル 日本,Asia-Pacific,Japan,Asia/Tokyo,ja,vc_pe,pm_cio,cold,B,new,25
+暗号資産 ヘッジファンド 日本,Asia-Pacific,Japan,Asia/Tokyo,ja,hedge_fund,pm_cio,cold,B,new,25
+가상자산 벤처캐피탈 한국,Asia-Pacific,South Korea,Asia/Seoul,ko,vc_pe,pm_cio,cold,B,new,25
+가상자산 헤지펀드 한국,Asia-Pacific,South Korea,Asia/Seoul,ko,hedge_fund,pm_cio,cold,B,new,25
+加密货币 投资 机构 香港,Asia-Pacific,Hong Kong,Asia/Hong_Kong,zh,vc_pe,pm_cio,cold,B,new,25
+加密 资产 对冲 基金 香港,Asia-Pacific,Hong Kong,Asia/Hong_Kong,zh,hedge_fund,pm_cio,cold,B,new,25
+criptomonedas venture capital latinoamerica,Latin America,,America/Sao_Paulo,es,vc_pe,pm_cio,cold,B,new,30
+fondos cripto latinoamerica,Latin America,,America/Sao_Paulo,es,hedge_fund,pm_cio,cold,B,new,30
+venture capital cripto brasil,Latin America,Brazil,America/Sao_Paulo,pt,vc_pe,pm_cio,cold,B,new,25
+fundo de criptoativos brasil,Latin America,Brazil,America/Sao_Paulo,pt,hedge_fund,pm_cio,cold,B,new,25
+venture capital cripto mexico,Latin America,Mexico,America/Mexico_City,es,vc_pe,pm_cio,cold,B,new,20
+digital asset hedge fund south africa,Africa,South Africa,Africa/Johannesburg,en,hedge_fund,pm_cio,cold,B,new,20
+crypto venture capital south africa,Africa,South Africa,Africa/Johannesburg,en,vc_pe,pm_cio,cold,B,new,20
+digital asset investment firm nigeria,Africa,Nigeria,Africa/Lagos,en,hedge_fund,pm_cio,cold,C,new,20

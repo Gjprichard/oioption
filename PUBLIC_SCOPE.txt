@@ -1,0 +1,2 @@
+Public allowlist: landing website research/authentication components and system research UI/API components.
+Private denylist: quant trading, scheduler, trading engine, configuration/admin operations, payment processing, deployment, secrets, production data, internal documentation.

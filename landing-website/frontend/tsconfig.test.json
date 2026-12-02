@@ -1,0 +1,16 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "allowImportingTsExtensions": true,
+    "incremental": false
+  },
+  "include": [
+    "lib/market-narrative.ts",
+    "lib/market-narrative.test.ts",
+    "lib/public-news.ts",
+    "lib/public-news.test.ts"
+  ],
+  "exclude": [
+    "node_modules"
+  ]
+}

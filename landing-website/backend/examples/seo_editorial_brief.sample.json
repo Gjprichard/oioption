@@ -1,0 +1,27 @@
+{
+  "asOf": "2026-04-17",
+  "macroData": [
+    "US Treasury yields have stayed sticky, which keeps easy-liquidity narratives on a short leash.",
+    "Dollar weakness has supported risk sentiment without giving the market a free pass."
+  ],
+  "monetaryPolicy": [
+    "Recent Federal Reserve remarks have been cautious rather than outright dovish, leaving room for risk but not blind leverage."
+  ],
+  "politicalSpeeches": [
+    "US campaign rhetoric around crypto has become more openly competitive, which keeps regulatory language tradable."
+  ],
+  "policyTailwinds": [
+    "Spot-ETF flow resilience and friendlier digital-asset policy language are still helping BTC on shallow pullbacks."
+  ],
+  "policyHeadwinds": [
+    "Any fresh enforcement-heavy rhetoric would likely hit ETH beta harder than BTC leadership."
+  ],
+  "watchItems": [
+    "Fed speakers",
+    "ETF flow updates",
+    "US regulatory headlines"
+  ],
+  "citations": [
+    "Add source links or internal notes here before production use."
+  ]
+}

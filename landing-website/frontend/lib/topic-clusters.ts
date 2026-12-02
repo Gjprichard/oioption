@@ -38,8 +38,8 @@ const TOPIC_CLUSTER_PATHS: Record<TopicClusterKey, string> = {
   'bitcoin-options': '/bitcoin-options',
   'ethereum-options': '/ethereum-options',
   'us-equity-options': '/us-equity-options',
-  'institutional-crypto-execution': '/institutional-crypto-execution',
-  'institutional-crypto-options': '/institutional-crypto-options',
+  'institutional-crypto-execution': '/features',
+  'institutional-crypto-options': '/features',
 }
 
 const TOPIC_CLUSTERS_EN: Record<TopicClusterKey, Omit<TopicClusterEntry, 'key' | 'path'>> = {

@@ -39,7 +39,7 @@ export default function FloatingCTA() {
         >
           {/* Main CTA Button */}
           <Link
-            href="/pricing"
+            href="/features"
             className="group flex items-center gap-3 px-6 py-4 rounded-2xl bg-gradient-to-r from-primary to-primary-light text-white font-bold shadow-2xl hover:shadow-primary/30 hover:scale-105 transition-all duration-300"
             style={{
               boxShadow: '0 10px 40px rgba(46, 125, 50, 0.4), 0 0 0 1px rgba(255,255,255,0.1)'

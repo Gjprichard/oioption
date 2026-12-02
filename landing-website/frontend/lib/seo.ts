@@ -197,7 +197,7 @@ export const PROFESSIONAL_TRADER_WORKFLOW = {
     {
       name: 'Execution and risk review',
       description: 'Use risk-gate, entry-band, and institutional RFQ workflows when the structure requires controlled execution.',
-      path: '/institutional-crypto-options',
+      path: '/features',
     },
   ],
   relatedQueries: [
@@ -372,7 +372,7 @@ export const PAGE_SEO = {
     changeFrequency: 'daily',
   },
   institutionalCryptoExecution: {
-    path: '/institutional-crypto-execution',
+    path: '/features',
     title: 'Institutional Options Execution',
     description:
       'Consolidated institutional options execution product covering RFQ intake, risk permission, liquidation entry bands, and execution context.',
@@ -412,7 +412,7 @@ export const PAGE_SEO = {
     changeFrequency: 'weekly',
   },
   pricing: {
-    path: '/pricing',
+    path: '/features',
     title: 'Pricing for Crypto Options Analytics',
     description:
       'Compare OIOption plans for crypto open interest analytics, institutional options monitoring, and trading workflow support.',
@@ -500,7 +500,7 @@ export const PAGE_SEO = {
     changeFrequency: 'weekly',
   },
   institutionalCryptoOptions: {
-    path: '/institutional-crypto-options',
+    path: '/features',
     title: 'Institutional Crypto Options RFQ and Block Trading Workflow',
     description:
       'Understand institutional crypto options RFQ, block trading, multi-leg execution and structure-aware desk workflow.',
@@ -566,7 +566,7 @@ export const PAGE_SEO = {
     changeFrequency: 'monthly',
   },
   institutionalBlockTrading: {
-    path: '/institutional/options-block-trading',
+    path: '/features',
     title: 'Institutional Options Block Trading RFQ',
     description:
       'Structured institutional RFQ intake for crypto and US equity options block trading workflows.',
@@ -617,18 +617,6 @@ export const PAGE_SEO = {
     path: '/login',
     title: 'Account Login',
     description: 'Secure sign-in for existing OIOption customers.',
-    noindex: true,
-  },
-  checkout: {
-    path: '/checkout',
-    title: 'Checkout',
-    description: 'Secure checkout for active OIOption orders.',
-    noindex: true,
-  },
-  dashboard: {
-    path: '/dashboard',
-    title: 'Dashboard',
-    description: 'Customer dashboard for active OIOption accounts.',
     noindex: true,
   },
   forgotPassword: {

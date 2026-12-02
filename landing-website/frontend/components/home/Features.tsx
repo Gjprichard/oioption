@@ -8,8 +8,6 @@ import {
   BarChart3,
   Brain,
   LineChart,
-  TrendingUp,
-  Settings,
   ArrowRight,
   Sparkles
 } from 'lucide-react'
@@ -23,8 +21,6 @@ const features = [
   { icon: BarChart3, slug: 'netPosition', color: 'from-blue-500 to-indigo-600', accent: '#3B82F6' },
   { icon: Brain, slug: 'eagleDecision', color: 'from-violet-500 to-purple-600', accent: '#8B5CF6' },
   { icon: LineChart, slug: 'visualization', color: 'from-cyan-500 to-teal-600', accent: '#06B6D4' },
-  { icon: TrendingUp, slug: 'quantTrading', color: 'from-green-500 to-emerald-600', accent: '#22C55E' },
-  { icon: Settings, slug: 'configuration', color: 'from-slate-500 to-gray-600', accent: '#64748B' },
 ]
 
 const containerVariants: Variants = {

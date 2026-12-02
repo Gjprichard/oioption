@@ -1,2 +1,4 @@
-Public allowlist: landing website research/authentication components and system research UI/API components.
-Private denylist: quant trading, scheduler, trading engine, configuration/admin operations, payment processing, deployment, secrets, production data, internal documentation.
+OIOption Community Edition public boundary
+
+Included: free landing website, public market research UI/API, public authentication, contact form, and read-only market data adapters.
+Excluded: automated or manual order execution, quantitative trading, strategies, schedulers, risk engines, private configuration, payment/billing, administration, deployment infrastructure, secrets, production data, and internal documentation.

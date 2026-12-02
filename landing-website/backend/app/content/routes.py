@@ -30,7 +30,6 @@ from app.content.schemas import (
 from app.content.store import content_store, utc_now_iso
 from app.database.connection import get_db
 from app.database.models import ArticleComment, User
-from app.admin.access import is_primary_admin
 
 
 router = APIRouter(prefix="/content", tags=["内容发布"])
@@ -98,7 +97,7 @@ async def _resolve_admin_user(
 
     result = await db.execute(select(User).where(User.id == user_id_int))
     user = result.scalar_one_or_none()
-    if user and user.is_active and is_primary_admin(user):
+    if user and user.is_active and bool(getattr(user, "is_admin", False)):
         return user
     return None
 
@@ -209,116 +208,3 @@ async def create_article_comment(
     await db.commit()
     await db.refresh(comment)
     return _comment_response(comment)
-
-
-@router.get("/admin/comments", response_model=ArticleCommentAdminListResponse)
-async def list_admin_comments(
-    comment_status: Optional[str] = Query("pending", alias="status"),
-    slug: Optional[str] = Query(None),
-    locale: Optional[SupportedContentLocale] = Query(None),
-    limit: int = Query(100, ge=1, le=200),
-    db: AsyncSession = Depends(get_db),
-    _admin=Depends(require_content_admin),
-):
-    allowed_statuses = {"pending", "approved", "hidden"}
-    filters = []
-
-    if comment_status and comment_status != "all":
-        if comment_status not in allowed_statuses:
-            raise HTTPException(status_code=status.HTTP_422_UNPROCESSABLE_ENTITY, detail="invalid comment status")
-        filters.append(ArticleComment.status == comment_status)
-    if slug:
-        filters.append(ArticleComment.slug == slug)
-    if locale:
-        filters.append(ArticleComment.locale == locale)
-
-    query = select(ArticleComment).order_by(ArticleComment.created_at.desc(), ArticleComment.id.desc()).limit(limit)
-    if filters:
-        query = query.where(*filters)
-
-    result = await db.execute(query)
-    items = [_comment_admin_response(comment) for comment in result.scalars().all()]
-    return ArticleCommentAdminListResponse(items=items, total=len(items), asOf=utc_now_iso())
-
-
-@router.patch("/admin/comments/{comment_id}", response_model=ArticleCommentAdminResponse)
-async def moderate_admin_comment(
-    comment_id: int,
-    payload: ArticleCommentModerationPayload,
-    db: AsyncSession = Depends(get_db),
-    _admin=Depends(require_content_admin),
-):
-    result = await db.execute(select(ArticleComment).where(ArticleComment.id == comment_id))
-    comment = result.scalar_one_or_none()
-    if comment is None:
-        raise HTTPException(status_code=status.HTTP_404_NOT_FOUND, detail="comment not found")
-
-    comment.status = payload.status
-    await db.commit()
-    await db.refresh(comment)
-    return _comment_admin_response(comment)
-
-
-@router.get("/assets/{asset_path:path}")
-async def get_content_asset(asset_path: str):
-    safe_parts = [part for part in asset_path.split("/") if part and part not in {".", ".."}]
-    if len(safe_parts) != len([part for part in asset_path.split("/") if part]):
-        raise HTTPException(status_code=status.HTTP_404_NOT_FOUND, detail="asset not found")
-
-    root = content_store.path.parent / "content_assets"
-    target = (root / Path(*safe_parts)).resolve()
-    root_resolved = root.resolve()
-    if root_resolved not in target.parents and target != root_resolved:
-        raise HTTPException(status_code=status.HTTP_404_NOT_FOUND, detail="asset not found")
-    if not target.exists() or not target.is_file():
-        raise HTTPException(status_code=status.HTTP_404_NOT_FOUND, detail="asset not found")
-
-    media_type = PUBLIC_ASSET_MEDIA_TYPES.get(target.suffix.lower())
-    if media_type is None:
-        raise HTTPException(status_code=status.HTTP_404_NOT_FOUND, detail="asset not found")
-
-    return FileResponse(
-        target,
-        media_type=media_type,
-        headers={"X-Robots-Tag": "noindex, nofollow, noarchive"},
-    )
-
-
-@router.get("/admin/articles", response_model=AdminInsightArticleListResponse)
-async def list_admin_articles(
-    _admin=Depends(require_content_admin),
-):
-    items = content_store.list_all_articles()
-    return AdminInsightArticleListResponse(
-        items=[ManagedInsightArticleResponse(**item) for item in items],
-        total=len(items),
-        asOf=utc_now_iso(),
-    )
-
-
-@router.post("/admin/articles/upsert", response_model=ManagedInsightArticleResponse)
-async def upsert_admin_article(
-    payload: ManagedInsightArticlePayload,
-    _admin=Depends(require_content_admin),
-):
-    saved = await content_store.upsert_article(payload)
-    return ManagedInsightArticleResponse(**saved)
-
-
-@router.post("/admin/research/articles/upsert", response_model=ManagedInsightArticleResponse)
-async def upsert_admin_research_article(
-    payload: ManagedInsightArticlePayload,
-    _admin=Depends(require_content_admin),
-):
-    saved = await content_store.upsert_article(payload)
-    return ManagedInsightArticleResponse(**saved)
-
-
-@router.delete("/admin/articles/{slug}", response_model=DeleteInsightArticleResponse)
-async def delete_admin_article(
-    slug: str,
-    locale: SupportedContentLocale = Query("en"),
-    _admin=Depends(require_content_admin),
-):
-    deleted = await content_store.delete_article(slug, locale)
-    return DeleteInsightArticleResponse(deleted=deleted, slug=slug, locale=locale)

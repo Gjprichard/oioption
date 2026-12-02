@@ -105,7 +105,7 @@ const EN_DATA_SNAPSHOT_PAGES: Record<DataSnapshotPageKey, DataSnapshotPageData> 
     primaryCtaLabel: 'View market structure report',
     primaryCtaHref: '/insights',
     secondaryCtaLabel: 'See execution platform',
-    secondaryCtaHref: '/pricing',
+    secondaryCtaHref: '/features',
   },
   btcLiquidationZones: {
     path: '/btc-liquidation-zones',
@@ -168,14 +168,14 @@ const EN_DATA_SNAPSHOT_PAGES: Record<DataSnapshotPageKey, DataSnapshotPageData> 
       },
       {
         title: 'Pricing',
-        href: '/pricing',
+        href: '/features',
         description: 'Access execution-grade workflow.',
       },
     ],
     primaryCtaLabel: 'Open BTC options data',
     primaryCtaHref: '/btc-options-open-interest',
     secondaryCtaLabel: 'See execution platform',
-    secondaryCtaHref: '/pricing',
+    secondaryCtaHref: '/features',
   },
   ethLiquidationZones: {
     path: '/eth-liquidation-zones',
@@ -238,14 +238,14 @@ const EN_DATA_SNAPSHOT_PAGES: Record<DataSnapshotPageKey, DataSnapshotPageData> 
       },
       {
         title: 'Pricing',
-        href: '/pricing',
+        href: '/features',
         description: 'Access execution-grade workflow.',
       },
     ],
     primaryCtaLabel: 'Open ETH options data',
     primaryCtaHref: '/eth-options-open-interest',
     secondaryCtaLabel: 'See execution platform',
-    secondaryCtaHref: '/pricing',
+    secondaryCtaHref: '/features',
   },
   cryptoOptionsRiskGate: {
     path: '/crypto-options-risk-gate',
@@ -315,7 +315,7 @@ const EN_DATA_SNAPSHOT_PAGES: Record<DataSnapshotPageKey, DataSnapshotPageData> 
     primaryCtaLabel: 'View market structure report',
     primaryCtaHref: '/insights',
     secondaryCtaLabel: 'See execution platform',
-    secondaryCtaHref: '/pricing',
+    secondaryCtaHref: '/features',
   },
 }
 
@@ -388,7 +388,7 @@ const ZH_DATA_SNAPSHOT_PAGES: Record<DataSnapshotPageKey, DataSnapshotPageData> 
     primaryCtaLabel: '查看市场结构报告',
     primaryCtaHref: '/insights',
     secondaryCtaLabel: '查看执行平台',
-    secondaryCtaHref: '/pricing',
+    secondaryCtaHref: '/features',
   },
   btcLiquidationZones: {
     path: '/btc-liquidation-zones',
@@ -451,14 +451,14 @@ const ZH_DATA_SNAPSHOT_PAGES: Record<DataSnapshotPageKey, DataSnapshotPageData> 
       },
       {
         title: '付费方案',
-        href: '/pricing',
+        href: '/features',
         description: '进入执行级工作流。',
       },
     ],
     primaryCtaLabel: '查看 BTC 期权数据',
     primaryCtaHref: '/btc-options-open-interest',
     secondaryCtaLabel: '查看执行平台',
-    secondaryCtaHref: '/pricing',
+    secondaryCtaHref: '/features',
   },
   ethLiquidationZones: {
     path: '/eth-liquidation-zones',
@@ -521,14 +521,14 @@ const ZH_DATA_SNAPSHOT_PAGES: Record<DataSnapshotPageKey, DataSnapshotPageData> 
       },
       {
         title: '付费方案',
-        href: '/pricing',
+        href: '/features',
         description: '进入执行级工作流。',
       },
     ],
     primaryCtaLabel: '查看 ETH 期权数据',
     primaryCtaHref: '/eth-options-open-interest',
     secondaryCtaLabel: '查看执行平台',
-    secondaryCtaHref: '/pricing',
+    secondaryCtaHref: '/features',
   },
   cryptoOptionsRiskGate: {
     path: '/crypto-options-risk-gate',
@@ -598,7 +598,7 @@ const ZH_DATA_SNAPSHOT_PAGES: Record<DataSnapshotPageKey, DataSnapshotPageData> 
     primaryCtaLabel: '查看市场结构报告',
     primaryCtaHref: '/insights',
     secondaryCtaLabel: '查看执行平台',
-    secondaryCtaHref: '/pricing',
+    secondaryCtaHref: '/features',
   },
 }
 

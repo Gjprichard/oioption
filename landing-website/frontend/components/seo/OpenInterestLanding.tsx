@@ -102,7 +102,7 @@ export default function OpenInterestLanding({ page }: OpenInterestLandingProps) 
                 <Link href="/markets/options" className="btn-primary px-8 py-3.5 text-center">
                   {ui.heroPrimary}
                 </Link>
-                <Link href="/pricing" className="btn-secondary px-8 py-3.5 text-center">
+                <Link href="/features" className="btn-secondary px-8 py-3.5 text-center">
                   {ui.heroSecondary}
                 </Link>
               </div>

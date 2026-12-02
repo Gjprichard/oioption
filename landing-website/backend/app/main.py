@@ -14,24 +14,12 @@ from app.config import settings
 from app.config import normalized_origin
 from app.database.connection import init_db, close_db, ping_db, async_session_maker
 from app.auth.routes import router as auth_router
-from app.payment.routes import (
-    router as payment_router,
-    expire_stale_pending_orders,
-    purge_old_pending_orders,
-    purge_old_email_verifications,
-    purge_old_captcha_challenges,
-)
 from app.contact.routes import router as contact_router
-from app.admin.routes import router as admin_router
 from app.market.routes import router as market_router
 from app.market.service import market_service
 from app.onchain_whale.routes import router as onchain_whale_router
 from app.onchain_whale.service import onchain_whale_service
 from app.content.routes import router as content_router
-from app.institutional.routes import router as institutional_router
-from app.outreach.routes import public_router as outreach_public_router
-from app.outreach.routes import router as outreach_router
-from app.user.routes import router as user_router
 from app.auth.jwt import ACCESS_TOKEN_COOKIE
 from app.security.ip_filter import IPAccessControlMiddleware
 from app.security.api_limiter import limiter, rate_limit_exceeded_handler
@@ -44,25 +32,6 @@ async def lifespan(app: FastAPI):
     # 启动时初始化数据库
     await init_db()
     print("✅ 数据库初始化完成")
-
-    async def payment_order_cleanup_loop():
-        while True:
-            try:
-                async with async_session_maker() as db:
-                    expired = await expire_stale_pending_orders(db)
-                    purged = await purge_old_pending_orders(db)
-                    verification_purged = await purge_old_email_verifications(db)
-                    captcha_purged = await purge_old_captcha_challenges(db)
-                    if expired or purged or verification_purged or captcha_purged:
-                        print(
-                            f"[支付清理] expired={expired}, archived={purged}, "
-                            f"verification_purged={verification_purged}, captcha_purged={captcha_purged}"
-                        )
-            except asyncio.CancelledError:
-                raise
-            except Exception as exc:
-                print(f"[支付清理] 定时任务异常: {exc}")
-            await asyncio.sleep(600)
 
     async def onchain_whale_refresh_loop():
         while True:
@@ -92,7 +61,6 @@ async def lifespan(app: FastAPI):
                 print(f"[美股市场状态] 定时刷新异常: {exc}")
             await asyncio.sleep(900)
 
-    cleanup_task = asyncio.create_task(payment_order_cleanup_loop())
     onchain_whale_task = (
         asyncio.create_task(onchain_whale_refresh_loop())
         if settings.ONCHAIN_WHALE_REFRESH_ENABLED
@@ -102,9 +70,6 @@ async def lifespan(app: FastAPI):
 
     yield
 
-    cleanup_task.cancel()
-    with suppress(asyncio.CancelledError):
-        await cleanup_task
     if onchain_whale_task:
         onchain_whale_task.cancel()
         with suppress(asyncio.CancelledError):
@@ -217,7 +182,6 @@ app.add_middleware(
     blocked_ranges=settings.BLOCKED_IP_RANGES,
     protected_paths=[
         f"{settings.API_PREFIX}/auth/register",
-        f"{settings.API_PREFIX}/payment",
     ],
     trust_proxy_headers=settings.TRUST_PROXY_HEADERS,
     trusted_proxy_ranges=settings.TRUSTED_PROXY_RANGES,
@@ -225,16 +189,10 @@ app.add_middleware(
 
 # 注册路由
 app.include_router(auth_router, prefix=settings.API_PREFIX)
-app.include_router(payment_router, prefix=settings.API_PREFIX)
 app.include_router(contact_router, prefix=settings.API_PREFIX)
-app.include_router(admin_router, prefix=settings.API_PREFIX)
 app.include_router(market_router, prefix=settings.API_PREFIX)
 app.include_router(onchain_whale_router, prefix=settings.API_PREFIX)
 app.include_router(content_router, prefix=settings.API_PREFIX)
-app.include_router(institutional_router, prefix=settings.API_PREFIX)
-app.include_router(outreach_public_router, prefix=settings.API_PREFIX)
-app.include_router(outreach_router, prefix=settings.API_PREFIX)
-app.include_router(user_router, prefix=settings.API_PREFIX)
 
 
 @app.get("/")

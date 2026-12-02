@@ -14,9 +14,6 @@ class UserRegister(BaseModel):
     name: str = Field(..., min_length=2, max_length=100)
     password: str = Field(..., min_length=8, max_length=50)
     phone: Optional[str] = None
-    verification_code: str = Field(..., min_length=6, max_length=6, pattern=r"^\d{6}$")
-    captcha_id: str = Field(..., min_length=16, max_length=100)
-    captcha_answer: str = Field(..., min_length=4, max_length=12)
 
 
 class RegisterVerificationRequest(BaseModel):

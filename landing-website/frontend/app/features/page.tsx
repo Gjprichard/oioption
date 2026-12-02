@@ -11,8 +11,6 @@ import {
   BarChart3,
   Brain,
   LineChart,
-  TrendingUp,
-  Settings,
   Zap,
   CheckCircle,
   Users,
@@ -33,8 +31,6 @@ const features = [
   { id: 'netPosition', icon: BarChart3, color: 'from-blue-500 to-indigo-600', accent: '#3B82F6' },
   { id: 'eagleDecision', icon: Brain, color: 'from-violet-500 to-purple-600', accent: '#8B5CF6' },
   { id: 'visualization', icon: LineChart, color: 'from-cyan-500 to-teal-600', accent: '#06B6D4' },
-  { id: 'quantTrading', icon: TrendingUp, color: 'from-green-500 to-emerald-600', accent: '#22C55E' },
-  { id: 'configuration', icon: Settings, color: 'from-slate-500 to-gray-600', accent: '#64748B' },
 ]
 
 export default function FeaturesPage() {
@@ -370,7 +366,7 @@ export default function FeaturesPage() {
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <Link 
-                  href="/pricing"
+                  href="/features"
                   className="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-xl bg-gradient-to-r from-emerald-600 to-green-500 text-white font-semibold shadow-lg hover:shadow-emerald-500/25 hover:scale-105 transition-all"
                 >
                   {t('home.cta.primary')}

@@ -76,7 +76,7 @@ const EN_EDITORIAL_INSIGHTS: InsightArticle[] = [
     relatedPages: [
       { title: 'US Equity Option Chain', href: '/us-equity-options' },
       { title: 'Macro Expectations', href: '/macro-expectations' },
-      { title: 'Institutional Options Execution', href: '/institutional-crypto-execution' },
+      { title: 'Institutional Options Execution', href: '/features' },
     ],
   },
   {
@@ -223,7 +223,7 @@ const EN_EDITORIAL_INSIGHTS: InsightArticle[] = [
     disclaimer: ['This article is for education only. It does not replace risk controls, professional supervision, or individualized financial advice.'],
     relatedPages: [
       { title: 'Trading Cognition, Science & Philosophy', href: '/insights/trading-cognition' },
-      { title: 'Institutional Options Execution', href: '/institutional-crypto-execution' },
+      { title: 'Institutional Options Execution', href: '/features' },
       { title: 'US Equity Option Chain', href: '/us-equity-options' },
     ],
   },
@@ -256,7 +256,7 @@ const ZH_EDITORIAL_INSIGHTS: InsightArticle[] = [
     methodology: ['本文用于延迟公开数据研究，不从公开期权链推断客户身份、做市商库存或执行意图。', '该框架用于组织跨资产证据，不构成投资建议或实时执行模型。'],
     disclaimerTitle: '风险提示',
     disclaimer: ['本文仅供研究和教育使用。股票与期权交易可能产生重大损失，延迟公开数据不适用于执行决策。'],
-    relatedPages: [{ title: '美股期权链', href: '/us-equity-options' }, { title: '宏观预期', href: '/macro-expectations' }, { title: '机构期权执行', href: '/institutional-crypto-execution' }],
+    relatedPages: [{ title: '美股期权链', href: '/us-equity-options' }, { title: '宏观预期', href: '/macro-expectations' }, { title: '机构期权执行', href: '/features' }],
   },
   {
     ...EN_EDITORIAL_INSIGHTS[1],
@@ -282,7 +282,7 @@ const ZH_EDITORIAL_INSIGHTS: InsightArticle[] = [
       { heading: '境界是承载力，不是身份', paragraphs: ['可以把二境到十四境视作承载力的比喻。更高境界不是傲慢许可证，而是更能容纳不确定性、保存资本、协调信息，并在众人需要速度时仍能慢下来。', '十四境的流程之所以能碾压二境，不在于更会喊方向，而在于能看到更多系统变量：流动性、相关性、操作故障、激励、时间跨度和犯错成本。但境界并非永久，一夜失眠、更大的授权或新的市场状态，都可能立刻暴露缺口。'], bullets: ['境界由压力下的行为证明，而不是上一笔盈利的大小。', '诚实持有的小仓位，比在否认中拖着的大仓位更高级。', '任务不是模仿别人的规模，而是在不破坏治理的前提下扩展承载力。'] },
       { heading: '找到能够重复的境界', paragraphs: ['持久的答案不是问今天能赚多少，而是问一套流程能否穿过亏损周、快速行情、操作中断和公开复盘。那才是交易者可以复利能力、而非向有利环境借自信的境界。', '交易中的修行不是逃离野心，而是给野心加容器：风险限额、预先承诺、复盘、休息，以及在内在状态不再匹配外部风险时主动缩小规模的谦卑。'] },
     ],
-    takeawayTitle: '修行不是口号', takeaways: ['心境是风险管理的一部分，因为它先改变执行质量，再改变盈亏。', '规模应跟随已经证明的流程、流动性与回撤承受力，而非自我或某一段盈利。', '你的当前境界，是仍能诚实、可逆且有纪律地承受的最大风险。'], methodologyTitle: '写作方法', methodology: ['本文提供交易实践的哲学与行为框架，不衡量心理适配度，也不提供通用仓位建议。'], disclaimerTitle: '风险提示', disclaimer: ['本文仅用于教育，不能替代风控、专业监督或个性化财务建议。'], relatedPages: [{ title: '交易认知科学与哲学', href: '/insights/trading-cognition' }, { title: '机构期权执行', href: '/institutional-crypto-execution' }, { title: '美股期权链', href: '/us-equity-options' }],
+    takeawayTitle: '修行不是口号', takeaways: ['心境是风险管理的一部分，因为它先改变执行质量，再改变盈亏。', '规模应跟随已经证明的流程、流动性与回撤承受力，而非自我或某一段盈利。', '你的当前境界，是仍能诚实、可逆且有纪律地承受的最大风险。'], methodologyTitle: '写作方法', methodology: ['本文提供交易实践的哲学与行为框架，不衡量心理适配度，也不提供通用仓位建议。'], disclaimerTitle: '风险提示', disclaimer: ['本文仅用于教育，不能替代风控、专业监督或个性化财务建议。'], relatedPages: [{ title: '交易认知科学与哲学', href: '/insights/trading-cognition' }, { title: '机构期权执行', href: '/features' }, { title: '美股期权链', href: '/us-equity-options' }],
   },
 ]
 

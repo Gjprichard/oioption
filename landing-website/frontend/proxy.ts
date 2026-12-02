@@ -12,10 +12,7 @@ const BACKUP_DOMAIN = process.env.NEXT_PUBLIC_BACKUP_DOMAIN || 'heidegger.it.com
 const RELEASE_GIT_SHA = process.env.APP_RELEASE_GIT_SHA || 'unknown'
 const RELEASE_BUILD_DATE = process.env.APP_RELEASE_BUILD_DATE || 'unknown'
 const NOINDEX_PATHS = [
-  '/admin',
-  '/checkout',
   '/dashboard',
-  '/docs',
   '/forgot-password',
   '/login',
   '/reset-password',

@@ -172,14 +172,14 @@ const EN_GUIDE: CryptoOptionsGuideData = {
     },
     {
       title: 'Institutional Crypto Options',
-      href: '/institutional-crypto-options',
+      href: '/features',
       description: 'Understand RFQ, block workflow and multi-leg execution.',
     },
   ],
   primaryCtaLabel: 'Open live options chain',
   primaryCtaHref: '/markets/options',
   secondaryCtaLabel: 'Choose professional plan',
-  secondaryCtaHref: '/pricing',
+  secondaryCtaHref: '/features',
 }
 
 const ZH_GUIDE: CryptoOptionsGuideData = {
@@ -302,14 +302,14 @@ const ZH_GUIDE: CryptoOptionsGuideData = {
     },
     {
       title: '机构数字货币期权',
-      href: '/institutional-crypto-options',
+      href: '/features',
       description: '了解 RFQ、大宗执行和多腿结构工作流。',
     },
   ],
   primaryCtaLabel: '打开实时期权链',
   primaryCtaHref: '/markets/options',
   secondaryCtaLabel: '购买专业版',
-  secondaryCtaHref: '/pricing',
+  secondaryCtaHref: '/features',
 }
 
 const LOCALIZED_GUIDES = {
@@ -436,7 +436,7 @@ const LOCALIZED_GUIDES = {
       },
       {
         title: '기관 크립토 옵션',
-        href: '/institutional-crypto-options',
+        href: '/features',
         description: 'RFQ, 블록 워크플로우, 멀티 레그 실행을 이해합니다.',
       },
     ],
@@ -565,7 +565,7 @@ const LOCALIZED_GUIDES = {
       },
       {
         title: '機関向け暗号資産オプション',
-        href: '/institutional-crypto-options',
+        href: '/features',
         description: 'RFQ、ブロックワークフロー、マルチレッグ執行を理解します。',
       },
     ],
@@ -694,7 +694,7 @@ const LOCALIZED_GUIDES = {
       },
       {
         title: 'Opciones cripto institucionales',
-        href: '/institutional-crypto-options',
+        href: '/features',
         description: 'RFQ, bloques y ejecución multileg para mesas profesionales.',
       },
     ],
@@ -823,7 +823,7 @@ const LOCALIZED_GUIDES = {
       },
       {
         title: 'Options crypto institutionnelles',
-        href: '/institutional-crypto-options',
+        href: '/features',
         description: 'RFQ, blocs et exécution multi-jambes pour desks professionnels.',
       },
     ],
@@ -952,7 +952,7 @@ const LOCALIZED_GUIDES = {
       },
       {
         title: 'Институциональные крипто-опционы',
-        href: '/institutional-crypto-options',
+        href: '/features',
         description: 'RFQ, block workflow и multi-leg execution.',
       },
     ],
@@ -1081,7 +1081,7 @@ const LOCALIZED_GUIDES = {
       },
       {
         title: 'Opções cripto institucionais',
-        href: '/institutional-crypto-options',
+        href: '/features',
         description: 'RFQ, fluxo de blocos e execução multi-leg para desks profissionais.',
       },
     ],

@@ -35,19 +35,19 @@ export default function TopicCluster() {
             {
               title: '机构期权 RFQ',
               desc: '把机构数字货币期权的大宗执行、RFQ 和多腿结构讲清楚。',
-              href: '/institutional-crypto-options',
+              href: '/features',
             },
           ],
           dataItems: [
             {
               title: '期权大宗交易询价',
               desc: '机构期权的大宗询价、单腿多腿和自定义结构入口。',
-              href: '/institutional/options-block-trading',
+              href: '/features',
             },
             {
               title: '机构期权执行',
               desc: '把工作流、风控门和入场价格带收敛成产品说明。',
-              href: '/institutional-crypto-execution',
+              href: '/features',
             },
           ],
         }
@@ -76,19 +76,19 @@ export default function TopicCluster() {
             {
               title: 'Institutional RFQ',
               desc: 'Explains institutional crypto options RFQ, block trading and multi-leg execution.',
-              href: '/institutional-crypto-options',
+              href: '/features',
             },
           ],
           dataItems: [
             {
               title: 'Block Trading RFQ',
               desc: 'Institutional inquiry for single-leg, multi-leg, and custom option structures.',
-              href: '/institutional/options-block-trading',
+              href: '/features',
             },
             {
               title: 'Institutional Options Execution',
               desc: 'Product brief for workflow, risk gate, and entry bands.',
-              href: '/institutional-crypto-execution',
+              href: '/features',
             },
           ],
         }
@@ -151,7 +151,7 @@ export default function TopicCluster() {
               <h3 className="text-2xl font-bold text-text-primary">{copy.dataTitle}</h3>
               <p className="mt-2 max-w-2xl text-sm leading-7 text-text-secondary">{copy.dataSubtitle}</p>
             </div>
-            <Link href="/institutional-crypto-execution" className="text-sm font-semibold text-primary-light hover:text-primary">
+            <Link href="/features" className="text-sm font-semibold text-primary-light hover:text-primary">
               {locale === 'zh' ? '查看执行数据入口' : 'Open execution data pages'}
             </Link>
           </div>

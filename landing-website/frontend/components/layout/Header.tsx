@@ -16,7 +16,7 @@ const navItems = [
   { href: '', key: 'markets' },
   { href: '', key: 'research' },
   { href: '/guide', key: 'guide' },
-  { href: '/pricing', key: 'pricing' },
+  { href: '/features', key: 'pricing' },
   { href: '/about', key: 'about' },
   { href: '/contact', key: 'contact' },
 ]
@@ -81,7 +81,7 @@ const languageMenuLocales: Locale[] = ['en', 'ko', 'ja', 'es', 'fr', 'ru', 'pt',
 
 const institutionalDeskLinks = [
   {
-    href: '/institutional/options-block-trading',
+    href: '/features',
     labelKey: 'institutionalOptionsRfq',
     descKey: 'institutionalOptionsRfqDesc',
   },
@@ -369,7 +369,7 @@ export default function Header() {
 
             {/* CTA Button */}
             <Link
-              href="/pricing"
+              href="/features"
               className="btn-primary text-sm px-5 py-2"
             >
               {t('nav.buyNow')}
@@ -501,7 +501,7 @@ export default function Header() {
                 {t('nav.login')}
                   </Link>
                   <Link
-                    href="/pricing"
+                    href="/features"
                     className="btn-primary flex-1 text-center text-sm py-2"
                   >
                 {t('nav.buyNow')}

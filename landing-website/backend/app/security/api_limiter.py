@@ -59,18 +59,3 @@ def rate_limit_exceeded_handler(request: Request, exc: RateLimitExceeded):
 def rate_limit_auth(func):
     """认证相关接口限制: 10次/分钟"""
     return limiter.limit("10/minute")(func)
-
-
-def rate_limit_payment(func):
-    """支付相关接口限制: 20次/分钟"""
-    return limiter.limit("20/minute")(func)
-
-
-def rate_limit_contact(func):
-    """联系表单限制: 5次/分钟"""
-    return limiter.limit("5/minute")(func)
-
-
-def rate_limit_general(func):
-    """通用接口限制: 60次/分钟"""
-    return limiter.limit("60/minute")(func)

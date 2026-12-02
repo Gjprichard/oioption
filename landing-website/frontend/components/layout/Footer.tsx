@@ -10,10 +10,10 @@ const footerLinks = {
     { key: 'cryptoOptions', href: '/crypto-options' },
     { key: 'openInterest', href: '/crypto-open-interest' },
     { key: 'features', href: '/features' },
-    { key: 'institutionalOptionsRfq', href: '/institutional/options-block-trading' },
-    { key: 'institutionalOptionsExecution', href: '/institutional-crypto-execution' },
+    { key: 'institutionalOptionsRfq', href: '/features' },
+    { key: 'institutionalOptionsExecution', href: '/features' },
     { key: 'guide', href: '/guide' },
-    { key: 'pricing', href: '/pricing' },
+    { key: 'pricing', href: '/features' },
     { key: 'faq', href: '/guide#faq' },
   ],
   support: [

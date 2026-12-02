@@ -174,10 +174,6 @@ class Settings(BaseSettings):
     PAYMENT_MX_CHECK_ENABLED: bool = True
     PAYMENT_MX_CHECK_TIMEOUT_SECONDS: float = 3.0
 
-    # 退款手续费配置（已弃用，实际使用阶梯费率）
-    # 阶梯费率: 24h内 30%服务费（退款70%）, 24-48h 50%服务费（退款50%）, >48h 不允许退款
-    # 详见 payment/routes.py 中的 REFUND_POLICY
-    REFUND_FEE_RATE: float = 0.30  # 默认显示最低档费率，仅用于前端展示
     
     # Telegram 通知配置
     # Bot Token: 从 @BotFather 获取

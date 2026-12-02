@@ -277,7 +277,7 @@ const EN_INTENT_PAGES: Record<IntentPageKey, IntentPageData> = {
     relatedPages: [
       {
         title: 'Institutional RFQ',
-        href: '/institutional/options-block-trading',
+        href: '/features',
         description: 'Submit a structured crypto options RFQ.',
       },
       {
@@ -297,7 +297,7 @@ const EN_INTENT_PAGES: Record<IntentPageKey, IntentPageData> = {
       },
     ],
     primaryCtaLabel: 'Open institutional RFQ',
-    primaryCtaHref: '/institutional/options-block-trading',
+    primaryCtaHref: '/features',
     secondaryCtaLabel: 'Explore crypto options guide',
     secondaryCtaHref: '/crypto-options',
   },
@@ -537,7 +537,7 @@ const ZH_INTENT_PAGES: Record<IntentPageKey, IntentPageData> = {
     relatedPages: [
       {
         title: '机构 RFQ 页面',
-        href: '/institutional/options-block-trading',
+        href: '/features',
         description: '直接提交结构化数字货币期权询价。',
       },
       {
@@ -557,7 +557,7 @@ const ZH_INTENT_PAGES: Record<IntentPageKey, IntentPageData> = {
       },
     ],
     primaryCtaLabel: '打开机构 RFQ',
-    primaryCtaHref: '/institutional/options-block-trading',
+    primaryCtaHref: '/features',
     secondaryCtaLabel: '查看数字货币期权指南',
     secondaryCtaHref: '/crypto-options',
   },

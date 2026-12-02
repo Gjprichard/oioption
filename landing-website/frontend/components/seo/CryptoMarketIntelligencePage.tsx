@@ -124,7 +124,7 @@ export default function CryptoMarketIntelligencePage() {
           <div className="mt-6 flex flex-wrap gap-3">
             <Link href="/crypto-options" className="border border-white/20 px-4 py-3 text-sm text-white/75 hover:border-amber-300 hover:text-amber-200">Crypto options guide</Link>
             <Link href="/options-skew-analysis" className="border border-white/20 px-4 py-3 text-sm text-white/75 hover:border-amber-300 hover:text-amber-200">Options skew analysis</Link>
-            <Link href="/institutional-crypto-options" className="border border-white/20 px-4 py-3 text-sm text-white/75 hover:border-amber-300 hover:text-amber-200">Institutional workflow</Link>
+            <Link href="/features" className="border border-white/20 px-4 py-3 text-sm text-white/75 hover:border-amber-300 hover:text-amber-200">Institutional workflow</Link>
           </div>
         </section>
 

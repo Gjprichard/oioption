@@ -94,7 +94,7 @@ export default function OptionsMarketPage() {
           name: basicPlan.name,
           price: basicTrialPrice != null && featuredCycle ? `$${basicTrialPrice} / ${featuredCycle.label}` : '$99',
           includedCount: basicPlan.features.filter((feature) => feature.included).length,
-          href: '/checkout?plan=basic&cycle=7days',
+          href: '/register',
           featured: false,
         }
       : null,
@@ -104,7 +104,7 @@ export default function OptionsMarketPage() {
           name: professionalPlan.name,
           price: proTrialPrice != null && featuredCycle ? `$${proTrialPrice} / ${featuredCycle.label}` : '$199',
           includedCount: professionalPlan.features.filter((feature) => feature.included).length,
-          href: '/checkout?plan=professional&cycle=7days',
+          href: '/register',
           featured: true,
         }
       : null,
@@ -294,11 +294,11 @@ export default function OptionsMarketPage() {
               <h2 className="mt-3 text-2xl font-bold tracking-[-0.02em] text-white md:text-3xl">{marketCopy.buyGuide.title}</h2>
               <p className="mt-3 max-w-xl text-sm leading-7 text-white/60">{marketCopy.buyGuide.subtitle}</p>
               <div className="mt-6 flex flex-wrap gap-3">
-                <Link href="/checkout?plan=professional&cycle=7days" className="btn-primary">
+                <Link href="/register" className="btn-primary">
                   {marketCopy.buyGuide.primary}
                 </Link>
                 <Link
-                  href="/pricing"
+                  href="/features"
                   className="inline-flex items-center justify-center rounded-xl border border-white/12 bg-white/[0.03] px-6 py-3 text-sm font-semibold text-white transition-all hover:border-white/25 hover:bg-white/[0.06]"
                 >
                   {marketCopy.buyGuide.secondary}

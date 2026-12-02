@@ -97,7 +97,7 @@ export default function CTA() {
               className="flex flex-col sm:flex-row items-center justify-center gap-4"
             >
               <Link
-                href="/pricing"
+                href="/features"
                 className="group relative px-10 py-5 bg-white text-primary font-bold text-lg rounded-xl hover:bg-white/90 transition-all hover:shadow-xl hover:-translate-y-1 flex items-center gap-3"
               >
                 <span>{t('home.cta.primaryNew')}</span>

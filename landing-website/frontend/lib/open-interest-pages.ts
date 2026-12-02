@@ -235,7 +235,7 @@ export const OPEN_INTEREST_PAGES: Record<OpenInterestLandingPageKey, OpenInteres
     primaryCtaLabel: 'Open BTC market page',
     primaryCtaHref: '/markets/options',
     secondaryCtaLabel: 'Compare pricing',
-    secondaryCtaHref: '/pricing',
+    secondaryCtaHref: '/features',
     relatedPages: [
       {
         title: 'Crypto open interest',
@@ -1358,7 +1358,7 @@ const OPEN_INTEREST_PAGES_ZH: Partial<Record<OpenInterestLandingPageKey, OpenInt
     primaryCtaLabel: '打开 BTC 市场页',
     primaryCtaHref: '/markets/options',
     secondaryCtaLabel: '查看定价',
-    secondaryCtaHref: '/pricing',
+    secondaryCtaHref: '/features',
     relatedPages: [
       { title: '综合持仓页', description: '回到 BTC + ETH 的总览入口。', href: PAGE_SEO.cryptoOpenInterest.path },
       { title: 'BTC 期权持仓页', description: '更贴近关键词本身的 Bitcoin options 页面。', href: PAGE_SEO.btcOptionsOpenInterest.path },
@@ -2031,7 +2031,7 @@ function buildCoreLocalizedPage(locale: CoreLocalizedLocale, key: CorePageNoun):
     primaryCtaLabel: seed.primaryCtaLabel,
     primaryCtaHref: '/markets/options',
     secondaryCtaLabel: seed.secondaryCtaLabel,
-    secondaryCtaHref: '/pricing',
+    secondaryCtaHref: '/features',
     relatedPages: related,
   }
 }

@@ -1,7 +1,5 @@
 import { DEFAULT_LOCALE, LOCALE_TAGS, isSupportedLocale } from './locales/config'
-import {
-  normalizeSystemUrl,
-  redirectToBackupOrigin,
+import {  redirectToBackupOrigin,
   shouldFailoverNetworkError,
   shouldFailoverStatus,
 } from './domain'
@@ -230,9 +228,6 @@ export interface RegisterRequest {
   name: string
   password: string
   phone?: string
-  verification_code: string
-  captcha_id: string
-  captcha_answer: string
 }
 
 export interface LoginResponse {
@@ -247,20 +242,6 @@ export async function register(data: RegisterRequest) {
   return apiRequest<{ message: string; success: boolean }>('/auth/register', {
     method: 'POST',
     body: JSON.stringify(data),
-  })
-}
-
-export async function sendRegistrationVerification(data: { email: string; name: string; captcha_id: string; captcha_answer: string }) {
-  return apiRequest<{ success: boolean; message: string; expires_in?: number; retry_after?: number }>('/auth/register/verification/send', {
-    method: 'POST',
-    body: JSON.stringify(data),
-  })
-}
-
-export async function getRegistrationCaptcha() {
-  return apiRequest<{ captcha_id: string; image_data_url: string; expires_in: number }>('/payment/captcha', {
-    method: 'POST',
-    body: JSON.stringify({}),
   })
 }
 
@@ -294,10 +275,6 @@ export interface DashboardSessionInfo {
   current_plan: string | null
   plan_expires_at: string | null
   is_active: boolean
-  is_admin: boolean
-  has_active_license: boolean
-  system_url: string
-  access_token: string | null
 }
 
 export async function login(data: LoginRequest) {
@@ -336,19 +313,6 @@ export async function getMe() {
   return request<UserWithLicense>('/auth/me')
 }
 
-export async function getDashboardSession() {
-  return request<DashboardSessionInfo>('/user/dashboard')
-}
-
-export async function verifyAccess() {
-  return request<{
-    allowed: boolean
-    plan_type: string
-    expires_at: string
-    system_url: string
-  }>('/auth/verify-access')
-}
-
 export async function logoutSession() {
   try {
     const apiBaseUrl = getApiBaseUrl()
@@ -364,22 +328,6 @@ export async function logoutSession() {
     clearTokens()
   }
 }
-
-// ========== SSO API ==========
-
-export interface SSOCodeResponse {
-  code: string
-  expires_in: number
-  redirect_url: string
-}
-
-export async function generateSSOCode(targetUrl?: string) {
-  return request<SSOCodeResponse>('/auth/generate-sso-code', {
-    method: 'POST',
-    body: JSON.stringify({ target_url: normalizeSystemUrl(targetUrl) }),
-  })
-}
-
 
 // Local token cleanup for browser sessions.
 export function setTokens(accessToken: string, refreshToken: string) {

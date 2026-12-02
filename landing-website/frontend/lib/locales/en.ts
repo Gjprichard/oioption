@@ -1262,28 +1262,7 @@ export const en = {
       systemMenu: 'Sidebar Menu → Visualization',
       keyMetrics: ['Chart Types', 'Data Dimensions', 'Time Periods', 'Interactive Features'],
     },
-    quantTrading: {
-      title: 'Quant Trading',
-      subtitle: 'Strategic → Tactical → Strategy → Execution → Control',
-      whatIs: 'Institutional-grade quantitative trading system with five sub-modules forming a complete trading loop: "Strategic Overview" for macro market analysis and position strategy; "Tactical Overview" for granular S/R analysis and pyramid entry parameters; "Strategy Matrix" for 5 professional strategy templates; "Trade Execution" for active order/history/position management; "Control Center" for real-time risk monitoring and emergency operations.',
-      subMenus: [
-        { name: 'Strategic Overview', desc: 'Macro market analysis, directional bias assessment and position strategy recommendations' },
-        { name: 'Tactical Overview', desc: 'Tactical S/R support/resistance analysis and pyramid entry parameter configuration' },
-        { name: 'Strategy Matrix', desc: '5 professional strategies: trend following, mean reversion, breakout, arbitrage, market making' },
-        { name: 'Trade Execution', desc: 'Active order management, trade history, position details and execution efficiency analysis' },
-        { name: 'Control Center', desc: 'Risk metrics dashboard, daily loss monitoring, stop-loss circuit breaker and emergency close' },
-      ],
-      howToUse: [
-        'Start with "Strategic Overview" for current macro market stance and positioning advice',
-        'Select matching professional strategy templates in "Strategy Matrix"',
-        'Configure S/R levels and pyramid entry parameters via "Tactical Overview"',
-        'Manage active orders, view history and positions in "Trade Execution"',
-        'Monitor risk in real-time and execute emergency operations in "Control Center"',
-      ],
-      forWho: 'Professional traders and institutional desks pursuing systematic, disciplined trading',
-      systemMenu: 'Sidebar Menu → Quant Trading',
-      keyMetrics: ['Strategic Signal', 'S/R Breakout', 'Strategy Returns', 'Risk Status'],
-    },
+
     configuration: {
       title: 'System Configuration',
       subtitle: 'Status Monitoring · API Management · Data Export',

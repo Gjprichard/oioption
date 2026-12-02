@@ -380,3 +380,21 @@ export async function generateSSOCode(targetUrl?: string) {
   })
 }
 
+
+// Local token cleanup for browser sessions.
+export function setTokens(accessToken: string, refreshToken: string) {
+  void accessToken
+  void refreshToken
+  clearTokens()
+}
+
+export function clearTokens() {
+  if (typeof window !== 'undefined') {
+    localStorage.removeItem('access_token')
+    localStorage.removeItem('refresh_token')
+  }
+}
+
+export function isLoggedIn() {
+  return typeof window !== 'undefined' && !!getLegacyAccessToken()
+}
